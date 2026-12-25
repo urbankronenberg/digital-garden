@@ -14,7 +14,7 @@ import { fileURLToPath } from "node:url"
 const TAG = "digital-garden"
 const VAULT = path.join(os.homedir(), "Obsidian")
 // Oberste Ordner, die auf der Website anders heissen sollen: "in Obsidian": "auf der Website"
-const RENAME = { "Vault One": "Digital Garden" }
+const RENAME = { "Vault One": "" }
 // -----------------------
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url))
