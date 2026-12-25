@@ -13,6 +13,8 @@ import { fileURLToPath } from "node:url"
 // ---- Einstellungen ----
 const TAG = "digital-garden"
 const VAULT = path.join(os.homedir(), "Obsidian")
+// Oberste Ordner, die auf der Website anders heissen sollen: "in Obsidian": "auf der Website"
+const RENAME = { "Vault One": "Digital Garden" }
 // -----------------------
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url))
@@ -36,6 +38,12 @@ function walk(dir, out = []) {
     else if (e.isFile()) out.push(path.relative(VAULT, p))
   }
   return out
+}
+
+// Pfad einer Vault-Datei auf der Website
+function target(f) {
+  const [top, ...rest] = f.split(path.sep)
+  return rest.length && Object.hasOwn(RENAME, top) ? path.join(RENAME[top], ...rest) : f
 }
 
 function split(text) {
@@ -104,20 +112,20 @@ function attachments(note, text) {
 }
 
 const notes = []
-const wanted = new Set()
+const wanted = new Map() // Pfad auf der Website -> Pfad im Vault
 for (const f of files.filter((f) => f.toLowerCase().endsWith(".md"))) {
   const text = fs.readFileSync(path.join(VAULT, f), "utf8")
   if (!isPublic(text)) continue
   notes.push(f)
-  wanted.add(f)
-  for (const a of attachments(f, text)) wanted.add(a)
+  wanted.set(target(f), f)
+  for (const a of attachments(f, text)) wanted.set(target(a), a)
 }
 
 const before = new Set(fs.existsSync(MANIFEST) ? JSON.parse(fs.readFileSync(MANIFEST, "utf8")) : [])
 const managed = []
 let copied = 0
-for (const f of [...wanted].sort()) {
-  const src = path.join(VAULT, f)
+for (const f of [...wanted.keys()].sort()) {
+  const src = path.join(VAULT, wanted.get(f))
   const dst = path.join(CONTENT, f)
   const exists = fs.existsSync(dst)
   const same = exists && fs.readFileSync(src).equals(fs.readFileSync(dst))
