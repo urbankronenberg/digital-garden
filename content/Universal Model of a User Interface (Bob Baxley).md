@@ -7,19 +7,22 @@ keywords: UX, Modell, Methode, Usability Review, Expert Review
 related: "[[Methoden und Modelle]]"
 publish: "false"
 ---
+<!-- Table of Contents arrowType: - | title: Inhalt  | codeBlocks: y -->
+# Inhalt
+- [[Universal Model of a User Interface (Bob Baxley)#Universal Model of a User Interface|Universal Model of a User Interface]]
+	- [[Universal Model of a User Interface (Bob Baxley)##Beurteilung interaktiver Produkte|Beurteilung interaktiver Produkte]]
+	- [[Universal Model of a User Interface (Bob Baxley)##Der Aufbau des Baxley-Modells|Der Aufbau des Baxley-Modells]]
+		- [[Universal Model of a User Interface (Bob Baxley)###Tiers und Layers|Tiers und Layers]]
+	- [[Universal Model of a User Interface (Bob Baxley)##Mit dem Modell arbeiten|Mit dem Modell arbeiten]]
+		- [[Universal Model of a User Interface (Bob Baxley)###Priorisierung der Findings|Priorisierung der Findings]]
+	- [[Universal Model of a User Interface (Bob Baxley)##Anwendung des Modells auf andere Felder|Anwendung des Modells auf andere Felder]]
+	- [[Universal Model of a User Interface (Bob Baxley)##Weitere Informationen|Weitere Informationen]]
+
+<!-- End of TOC -->
+
 # Universal Model of a User Interface
 
-```table-of-contents
-title: 
-style: nestedList # TOC style (nestedList|nestedOrderedList|inlineFirstLevel)
-minLevel: 0 # Include headings from the specified level
-maxLevel: 0 # Include headings up to the specified level
-include: 
-exclude: 
-includeLinks: true # Make headings clickable
-hideWhenEmpty: false # Hide TOC if no headings are found
-debugInConsole: false # Print debug info in Obsidian console
-```
+
 
 > [!tip] Zusammenfassung
 > Mit «The Universal Model of a User Interface» beschreibt der UX-Experte [Bob Baxley](https://www.linkedin.com/in/bbaxley/) ein Schichtenmodell, mit dessen Hilfe ein interaktives Produkt analysiert werden kann.
@@ -102,4 +105,3 @@ Abbildung des Baxley-Modells (ohne Zusatzinformation zu *User Awareness,*
 ![[baxley-universal-model-of-a-user-interface-v3-interaktives-produkt-nur-diagramm.png|300]]
 
 [^1]: https://dl.acm.org/doi/abs/10.1145/997078.997090
-
