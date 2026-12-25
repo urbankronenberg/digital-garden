@@ -1,6 +1,7 @@
 ---
-title: Welcome to Quartz
+title: Herzlich willkommen
 ---
 
-This is a blank Quartz installation.
-See the [documentation](https://quartz.jzhao.xyz) for how to get started.
+Urban Kronenberg, User Experience Architect.
+
+Alle Themen findest du unter [Tags](tags/).
