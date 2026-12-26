@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 // Kopiert alle Obsidian-Notizen mit dem Tag #digital-garden (samt Anhängen)
 // in den content-Ordner von Quartz. Der Vault wird nur gelesen, nie verändert.
+// Notizen mit "draft: true" in den Properties bleiben privat.
 //
 //   node garten-sync.mjs --probe   zeigt nur an, was passieren würde
 //   node garten-sync.mjs           überträgt
@@ -80,6 +81,8 @@ function isPublic(text) {
   return [...withoutCode(body).matchAll(/(?:^|\s)#([\p{L}\p{N}_/-]+)/gmu)].some((m) => isTag(m[1]))
 }
 
+const isDraft = (text) => /^draft\s*:\s*["']?true["']?\s*(?:#.*)?$/im.test(split(text)[0])
+
 const files = walk(VAULT)
 const byPath = new Map(files.map((f) => [norm(f), f]))
 const byName = new Map()
@@ -112,10 +115,15 @@ function attachments(note, text) {
 }
 
 const notes = []
+const drafts = []
 const wanted = new Map() // Pfad auf der Website -> Pfad im Vault
 for (const f of files.filter((f) => f.toLowerCase().endsWith(".md"))) {
   const text = fs.readFileSync(path.join(VAULT, f), "utf8")
   if (!isPublic(text)) continue
+  if (isDraft(text)) {
+    drafts.push(f)
+    continue
+  }
   notes.push(f)
   wanted.set(target(f), f)
   for (const a of attachments(f, text)) wanted.set(target(a), a)
@@ -160,6 +168,7 @@ for (const f of before) {
 }
 if (!probe) fs.writeFileSync(MANIFEST, JSON.stringify(managed, null, 2) + "\n")
 
+for (const f of drafts) console.log(`~ Entwurf, bleibt privat: ${f}`)
 console.log(
   `${probe ? "[Probe] " : ""}${notes.length} Notizen und ${wanted.size - notes.length} Anhänge mit #${TAG}: ` +
     `${copied} neu/geändert, ${removed} entfernt.`,
