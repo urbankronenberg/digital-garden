@@ -18,7 +18,7 @@ draft: false
 
 ## Psychologie und Wahrnehmung
 
-[[Gestaltgesetze]]
+[[Gestaltgesetze (Einführung)]]
 [[Vortrag Aviatik und UX]]
 
 ## Design

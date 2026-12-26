@@ -24,6 +24,12 @@ CAS Human Factors an der [FHNW](https://www.fhnw.ch/de))
 - [MAS Human Computer Interaction Design](https://www.ost.ch/de/weiterbildung/weiterbildungsangebot/informatik/mas-human-computer-interaction-design) (HCID) an der [Ostschweizer Fachhochschule ](https://www.ost.ch/de/) (OST) 2020–2023
 - [CAS Human Factors](https://www.fhnw.ch/de/weiterbildung/psychologie/cas-human-factors) an der [Fachhochschule Nordwestschweiz](https://www.fhnw.ch) (FHNW) 2025
 
+## Beruflicher Werdegang
+
+- [[Beruflicher Werdegang (Human Factors)|Human Factors]]
+- [[Beruflicher Werdegang (UX Design)|User Experience Design]]
+
+
 ## Das ist mir in meiner Arbeit wichtig
 
 - früher, kontinuierlicher Einbezug der Nutzer:innen
@@ -56,11 +62,11 @@ CAS Human Factors an der [FHNW](https://www.fhnw.ch/de))
 - Talk «The user: the unknown species – successful products through user research», ETH Zürich, VIScon 2023 → [YouTube](https://youtu.be/LWrAaJvE1ow?si=quLFdpFhjXx9K7oo)
 - Dozent für Prototyping und Validierung an der [Schule für Gestaltung Zürich](https://sfgz.ch) (SFGZ) 2023–2024
 
-## LinkedIn, Berufsverband
+## Berufsverband
 
-[LinkedIn](https://www.linkedin.com/in/urbankronenberg)
 Mitglied des Berufsverbandes [UX Schweiz](https://uxschweiz.ch)
 
 ## Kontakt
 
 urban [punkt] kronenberg [at] icloud [punkt] com
+[LinkedIn](https://www.linkedin.com/in/urbankronenberg)
