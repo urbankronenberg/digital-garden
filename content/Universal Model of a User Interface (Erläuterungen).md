@@ -6,6 +6,7 @@ tags:
 keywords: UX, Modell,
 related: "[[Universal Model of a User Interface (Bob Baxley)]]"
 draft: false
+explorer: false
 ---
 # Bob Baxley – Universal Model of a User Interface
 
