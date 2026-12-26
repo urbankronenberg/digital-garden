@@ -5,14 +5,15 @@ related: "[[About me]]"
 draft: false
 explorer: false
 ---
-# Beruflicher Werdegang (2)
+# Beruflicher Werdegang: Human Factors
+
+> [!NOTE] In an Nutshell
+> Im Lehrgang CAS Human Factors habe ich gelernt, wie Organisationen als sozio-technische Systeme funktionieren und wie Arbeitsprozesse gestaltet werden können, damit Menschen, Organisationen und Technik optimal zusammenspielen.
 
 ### CAS Human Factors
 
 Weiterbildung (FHNW)
 2025–2026
-
-> Im Lehrgang CAS Human Factors habe ich gelernt, wie Organisationen als sozio-technische Systeme funktionieren und wie Arbeitsprozesse gestaltet werden können, damit Menschen, Organisationen und Technik optimal zusammenspielen.
 
 #### Gruppenprojekt
 

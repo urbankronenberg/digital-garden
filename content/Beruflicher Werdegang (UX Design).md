@@ -9,7 +9,13 @@ explorer: false
 
 ## User Experience Design
 
-> Ich bin ein erfahrener Senior User Experience Designer, der den gesamten Prozess – von der Business Analyse über das Requirements Engineering bis hin zur Gestaltung der Interaktion und der Evaluation der Lösung – beherrscht.
+> [!NOTE] In a Nutshell
+> Ich bin ein erfahrener Senior User Experience Architect, der den gesamten Prozess – von der Business Analyse über das Requirements Engineering bis hin zur Gestaltung der Interaktion und der Evaluation der Lösung – beherrscht.
+
+
+![[fieldwalk-user-testing.jpeg|500]]
+
+Menschzentierte Entwicklung: Usability-Test vor Ort mit einem programmierten, interaktiven Augmented-Reality-Prototyp (MAS HCID an der OST, Rapperswil).
 
 ### Ergon Informatik AG
 
