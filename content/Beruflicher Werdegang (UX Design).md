@@ -12,11 +12,6 @@ explorer: false
 > [!NOTE] In a Nutshell
 > Ich bin ein erfahrener Senior User Experience Architect, der den gesamten Prozess – von der Business Analyse über das Requirements Engineering bis hin zur Gestaltung der Interaktion und der Evaluation der Lösung – beherrscht.
 
-
-![[fieldwalk-user-testing.jpeg|500]]
-
-Menschzentierte Entwicklung: Usability-Test vor Ort mit einem programmierten, interaktiven Augmented-Reality-Prototyp (MAS HCID an der OST, Rapperswil).
-
 ### Ergon Informatik AG
 
 Senior UX Architect
@@ -56,6 +51,8 @@ Hier habe ich mein Können vertieft und meine Erfahrung erweitert, sowohl im Pro
 - Stadt Zürich
 - Geberit
 - Fieldwalk
+
+> Das schönste Interface der Welt ist keinen Pfifferling wert, wenn die Nutzer:innen es nicht bedienen können.
 
 ### DSwiss AG, Zürich
 
@@ -128,4 +125,7 @@ Hier habe ich in einem multidisziplinären Umfeld digitale Produkte, Dienstleist
 - Stadler Rail
 - Swiss International Air Lines
 
-> Das schönste Interface der Welt ist keinen Pfifferling wert, wenn die Nutzer:innen es nicht bedienen können.
+
+![[fieldwalk-user-testing.jpeg|500]]
+
+Menschzentierte Entwicklung: Usability-Test vor Ort mit einem programmierten, interaktiven Augmented-Reality-Prototyp (MAS HCID an der OST, Rapperswil).

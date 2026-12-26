@@ -29,7 +29,8 @@ CAS Human Factors an der [FHNW](https://www.fhnw.ch/de))
 
 - [[Beruflicher Werdegang (Human Factors)|Human Factors]]
 - [[Beruflicher Werdegang (UX Design)|User Experience Design]]
-
+- [[Beruflicher Werdegang (Design und Technologie)|Grafikdesign und Technologie]]
+- [[Beruflicher Werdegang (Aus- und Weiterbildung)|Aus- und Weiterbildung und Dozententätigkeit]]
 
 ## Das ist mir in meiner Arbeit wichtig
 
