@@ -2,9 +2,9 @@
 title: Urban Kronenberg
 ---
 
-# Herzlich willkommen
+# Welcome
 
-![[camille-flammarion-universe-you-your-assumptions-your-software-your-users-crop-square.png]]
+![[camille-flammarion-universe-you-your-assumptions-your-software-your-users-crop-square.png|500]]
 
 **Hallo bei Urban Kronenberg.**
 
