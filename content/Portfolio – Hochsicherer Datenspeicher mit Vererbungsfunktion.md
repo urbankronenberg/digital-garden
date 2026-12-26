@@ -33,4 +33,3 @@ Eine intuitiv gestaltete Interaktion auf der Basis von Drag & Drop hilft den Nut
 - Prototyping (interaktiver Protoyp mit Figma und Zeplin)
 - breit angelegter Usability Test
 
-
