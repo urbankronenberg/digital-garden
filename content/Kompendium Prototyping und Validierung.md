@@ -25,7 +25,7 @@ draft: false
 
 ### Design – Theorie
 
-[[Zehn Thesen für gutes Design – Dieter Rams]]
+[[Zehn Thesen für gutes Design (Dieter Rams)]]
 [[Design ist nicht gleich Design]]
 [[Farbkontraste nach Johannes Itten]]
 
@@ -65,7 +65,7 @@ draft: false
 [[Universal Model of a User Interface (Bob Baxley)]]
 [[5E-Modell (Quesenbery)]]
 [[User, Task, Tool, Environment – Brian Shakel]]
-[[10 Usability-Heuristiken (Nielsen)]]
+[[10 Usability-Heuristiken (Jakob Nielsen)]]
 [[UEQ – User Experience Questionnaire]]
 [[Garrett-Eisberg-Modell]]
 [[Collaborative UX Design]]

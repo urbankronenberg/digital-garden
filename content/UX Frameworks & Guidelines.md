@@ -28,7 +28,7 @@ Die Interface Design Checklists von Vitaly Friedman gibt es auch als Kartenset (
 
 ### Kompendium Prototyping und Validierung
 
-- [[10 Usability-Heuristiken (Nielsen)]]
+- [[10 Usability-Heuristiken (Jakob Nielsen)]]
 - [[Interface Design Checklists (Vitaly Friedman)]]
 - [[Laws of UX]]
 
