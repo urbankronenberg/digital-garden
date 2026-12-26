@@ -40,7 +40,7 @@ Das Baxley-Modell. Eigene Abbildung, nach Baxley (2003)
 	- 1 – Conceptual Model
 
 Erläuterungen zu den einzelnen Gruppen und Ebenen:
-→ [[Universal Model of a User Interface – Erläuterungen]]
+→ [[Universal Model of a User Interface (Erläuterungen)]]
 
 ## Mit dem Modell arbeiten
 

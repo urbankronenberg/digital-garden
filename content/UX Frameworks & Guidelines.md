@@ -5,17 +5,6 @@ tags:
 related: "[[Kompendium Prototyping und Validierung]]"
 keywords: Design, Prototyping, Validierung, Kompendium
 ---
-<!-- Table of Contents arrowType: - | title: Inhalt  | codeBlocks: y -->
-# Inhalt
-- [[UX Frameworks & Guidelines – wo beginnen?#UX Frameworks & Guidelines – wo beginnen?|UX Frameworks & Guidelines – wo beginnen?]]
-	- [[UX Frameworks & Guidelines – wo beginnen?##Personen|Personen]]
-		- [[UX Frameworks & Guidelines – wo beginnen?###Vitaly Friedman|Vitaly Friedman]]
-	- [[UX Frameworks & Guidelines – wo beginnen?##Ressourcen|Ressourcen]]
-		- [[UX Frameworks & Guidelines – wo beginnen?###Kompendium Prototyping und Validierung|Kompendium Prototyping und Validierung]]
-		- [[UX Frameworks & Guidelines – wo beginnen?###Web|Web]]
-
-<!-- End of TOC -->
-
 # UX Frameworks & Guidelines – wo beginnen?
 
 ## Personen

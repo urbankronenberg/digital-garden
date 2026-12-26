@@ -73,5 +73,5 @@ related: "[[HF Medienmanagement]]"
 
 ## UX Frameworks & Guidelines
 
-[[UX Frameworks & Guidelines – wo beginnen?]]
+[[UX Frameworks & Guidelines]]
 
