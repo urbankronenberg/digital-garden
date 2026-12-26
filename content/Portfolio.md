@@ -5,7 +5,7 @@ tags:
 related: "[[About me]]"
 created: 2026-12-26T16:25:00
 updated: 2026-12-26T16:25:00
-explorer: false
+explorer: true
 draft: false
 ---
 # Projekte (Auszug)

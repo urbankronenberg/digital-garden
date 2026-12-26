@@ -1,7 +1,11 @@
 ---
-title: Herzlich willkommen
+title: Urban Kronenberg
 ---
 
-Urban Kronenberg, User Experience Architect.
+# Herzlich willkommen
 
-Alle Themen findest du unter [Tags](tags/).
+![[camille-flammarion-universe-you-your-assumptions-your-software-your-users-crop-square.png]]
+
+**Hallo bei Urban Kronenberg.**
+
+User Experience Architect. Dad. Jogger. Ich mag Jazz. Ausserdem: Human Factors. Die ersten Groteskschriften. Obsidian, Markdown, Quartz.
