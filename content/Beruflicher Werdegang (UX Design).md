@@ -7,10 +7,12 @@ explorer: false
 ---
 # Beruflicher Werdegang
 
-## User Experience Design
+# User Experience Design
 
-> [!NOTE] In a Nutshell
+> [!tip] In a Nutshell
 > Ich bin ein erfahrener Senior User Experience Architect, der den gesamten Prozess – von der Business Analyse über das Requirements Engineering bis hin zur Gestaltung der Interaktion und der Evaluation der Lösung – beherrscht.
+
+## Tätigkeiten
 
 ### Ergon Informatik AG
 
@@ -72,8 +74,7 @@ in Bezug auf die Usability und das User Interface Design weiterentwickelt.
 - Schreiben von Use Cases
 - Erstellen interaktiver Prototypen
 - Weiterentwicklung der digitalen Produkte
-- Entwicklung eines Piktogrammsystems für den Einsatz auf sämtlichen
-digitalen Plattformen
+- Entwicklung eines Piktogrammsystems für den Einsatz auf sämtlichen digitalen Plattformen
 
 #### Methoden und Modelle
 
@@ -89,7 +90,7 @@ digitalen Plattformen
 - Sketch
 - Illustrator
 
-### Nose Design AG, Zürich, Futureworks AG, Zürich
+### Nose Design AG, Zürich
 
 Graphic Designer
 UI Designer
@@ -128,4 +129,4 @@ Hier habe ich in einem multidisziplinären Umfeld digitale Produkte, Dienstleist
 
 ![[fieldwalk-user-testing.jpeg|500]]
 
-Menschzentierte Entwicklung: Usability-Test vor Ort mit einem programmierten, interaktiven Augmented-Reality-Prototyp (MAS HCID an der OST, Rapperswil).
+Menschzentierte Entwicklung: Usability-Test vor Ort mit einem programmierten, interaktiven Augmented-Reality-Prototyp (durchgeführt im Rahmen der Weiterbildung MAS HCID an der OST, Rapperswil).

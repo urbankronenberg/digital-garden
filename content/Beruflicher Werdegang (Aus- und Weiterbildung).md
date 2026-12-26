@@ -7,7 +7,7 @@ explorer: false
 ---
 # Beruflicher Werdegang
 
-> [!NOTE] Dozent: Prototyping und Validierung
+> [!tip] In a Nutshell
 > Als Dozent für Prototyping und Validierung gebe ich mein Wissen und meine Erfahrung an junge Professionals weiter.
 
 ## Dozententätigkeit

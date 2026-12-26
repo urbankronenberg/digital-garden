@@ -5,10 +5,12 @@ related: "[[About me]]"
 draft: false
 explorer: false
 ---
-# Beruflicher Werdegang: Human Factors
+# Human Factors
 
-> [!NOTE] In an Nutshell
+> [!tip] In an Nutshell
 > Im Lehrgang CAS Human Factors habe ich gelernt, wie Organisationen als sozio-technische Systeme funktionieren und wie Arbeitsprozesse gestaltet werden können, damit Menschen, Organisationen und Technik optimal zusammenspielen.
+
+## Weiterbildung
 
 ### CAS Human Factors
 

@@ -5,21 +5,27 @@ related: "[[About me]]"
 draft: false
 explorer: false
 ---
-# Beruflicher Werdegang
+# Grafikdesign und Technologie
 
-> [!NOTE] Design-Hintergrund
+> [!tip] In a Nutshell
 > Mit meinem Design-Hintergrund behalte ich die visuelle Komponente einer Interaktionslösung stets im Auge.
 
-## Grafik, Design, Technologie
+## Tätigkeiten
 
 ### Hilda Design Matters Ltd., Zürich
 
 Polygraf
 2011
 
-Arbeiten
-Werkzeuge
-InDesign, Illustrator, Photoshop
+#### Arbeiten
+
+- Gestaltung von Geschäftsberichten
+
+#### Werkzeuge
+
+- InDesign
+- Illustrator
+- Photoshop
 
 ### Prime Communications AG, Zürich
 
@@ -60,7 +66,7 @@ IT-Manager
 
 - Weiterentwicklung der IT-Infrastruktur
 
-### GGK Basel AG, Basel und Zürich, Lowe Lintas GGK AG, Zürich
+### GGK Basel AG, Basel und Zürich
 
 IT-Manager Head of Desktop Publishing Unit
 1995 bis 2000  
