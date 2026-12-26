@@ -2,7 +2,7 @@
 tags:
   - kompendium
   - digital-garden
-related: "[[Kompendium Prototyping und Validierung]]"
+related: "[[Prototyping und Validierung]]"
 keywords: Design, Prototyping, Validierung, Kompendium
 draft: false
 explorer: false
@@ -17,7 +17,7 @@ Urban Kronenberg
 
 Winterthur, im Februar 2026
 
-[[Kompendium Prototyping und Validierung|Inhaltsübersicht]]
+[[Prototyping und Validierung|Inhaltsübersicht]]
 [[Vorwort]]
 [[About me]]
 

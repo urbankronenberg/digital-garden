@@ -3,7 +3,7 @@ tags:
   - industrial-design
   - digital-garden
 keywords: Design, Dieter Rams,
-related: "[[Kompendium Prototyping und Validierung]]"
+related: "[[Prototyping und Validierung]]"
 draft: false
 explorer: false
 ---

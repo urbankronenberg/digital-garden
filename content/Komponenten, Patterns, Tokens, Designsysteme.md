@@ -2,7 +2,7 @@
 tags:
   - kompendium
   - digital-garden
-related: "[[Kompendium Prototyping und Validierung]]"
+related: "[[Prototyping und Validierung]]"
 keywords: Kompendium, Prototyping, Validierung
 draft: false
 explorer: false
