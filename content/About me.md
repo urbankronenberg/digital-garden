@@ -52,7 +52,7 @@ CAS Human Factors an der [FHNW](https://www.fhnw.ch/de)
 
 ## Projekte (Auszug)
 
-[[Portfolio]]
+[[Projekte und Portfolio]]
 
 - [[Portfolio – Hochsicherer Datenspeicher mit Vererbungsfunktion|Hochsicherer Dokumentenspeicher mit Passwortmanager und Vererbungsfunktion]]
 - [[Portfolio – Produktionsplattform für Werbemedien|Produktionsplattform für Werbemedien]]
