@@ -5,6 +5,7 @@ tags:
 related: "[[Kompendium Prototyping und Validierung]]"
 keywords: Design, Prototyping, Validierung, Kompendium
 draft: false
+explorer: false
 ---
 # Über dieses Kompendium
 

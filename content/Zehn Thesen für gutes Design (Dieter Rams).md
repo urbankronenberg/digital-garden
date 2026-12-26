@@ -5,11 +5,9 @@ tags:
 keywords: Design, Dieter Rams,
 related: "[[Kompendium Prototyping und Validierung]]"
 draft: false
+explorer: false
 ---
 # Zehn Thesen für gutes Design von Dieter Rams
-
-```table-of-contents
-```
 
 ![[dieter-rams 1.jpg|300]]
 

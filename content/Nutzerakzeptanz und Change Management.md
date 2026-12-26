@@ -5,6 +5,7 @@ tags:
 keywords: Design, Prototyping, Validierung, Kompendium
 related: "[[Kompendium Prototyping und Validierung]]"
 draft: false
+explorer: false
 ---
 # Nutzerakzeptanz und Change Management
 

@@ -5,6 +5,7 @@ tags:
 related: "[[Kompendium Prototyping und Validierung]]"
 keywords: Kompendium, Prototyping, Validierung
 draft: false
+explorer: false
 ---
 # Komponenten, Patterns, Tokens, Designsysteme
 

@@ -6,6 +6,7 @@ tags:
 keywords: HF Medienmanagement, Unterricht, Design, Prototyping, Validierung, Kompendium
 related: "[[HF Medienmanagement]]"
 draft: false
+explorer: false
 ---
 # Laws of UX
 
