@@ -5,28 +5,11 @@ tags:
 keywords: HF Medienmanagement, Prototyping, Validierung, Validation, Kompendium
 related: "[[HF Medienmanagement]]"
 ---
-<!-- Table of Contents arrowType: - | title: Inhalt  | codeBlocks: n -->
-# Inhalt
-- [[Kompendium Prototyping und Validierung#Kompendium Prototyping und Validierung|Kompendium Prototyping und Validierung]]
-	- [[Kompendium Prototyping und Validierung##Einführung|Einführung]]
-	- [[Kompendium Prototyping und Validierung##Psychologie und Wahrnehmung|Psychologie und Wahrnehmung]]
-	- [[Kompendium Prototyping und Validierung##Design|Design]]
-		- [[Kompendium Prototyping und Validierung###Design – Theorie|Design – Theorie]]
-		- [[Kompendium Prototyping und Validierung###Design – Gestaltungselemente|Design – Gestaltungselemente]]
-	- [[Kompendium Prototyping und Validierung##Prototyping|Prototyping]]
-		- [[Kompendium Prototyping und Validierung###Grundlagen des Prototypings|Grundlagen des Prototypings]]
-	- [[Kompendium Prototyping und Validierung##Validierung|Validierung]]
-		- [[Kompendium Prototyping und Validierung###Usability Testing|Usability Testing]]
-	- [[Kompendium Prototyping und Validierung##Methoden & Modelle|Methoden & Modelle]]
-	- [[Kompendium Prototyping und Validierung##UX Frameworks & Gui|UX Frameworks & Gui]]
-
-<!-- End of TOC -->
-
 # Kompendium Prototyping und Validierung
 
 ## Einführung
 
-[[Über mich]]
+[[About me]]
 [[Über dieses Kompendium]]
 [[Vorwort]]
 [[Welchen Wert hat Prototyping und Validierung?]]

@@ -6,22 +6,7 @@ tags:
 keywords: UX, Modell, Methode, Usability Review, Expert Review
 related: "[[Methoden und Modelle]]"
 ---
-<!-- Table of Contents arrowType: - | title: Inhalt  | codeBlocks: y -->
-# Inhalt
-- [[Universal Model of a User Interface (Bob Baxley)#Universal Model of a User Interface|Universal Model of a User Interface]]
-	- [[Universal Model of a User Interface (Bob Baxley)##Beurteilung interaktiver Produkte|Beurteilung interaktiver Produkte]]
-	- [[Universal Model of a User Interface (Bob Baxley)##Der Aufbau des Baxley-Modells|Der Aufbau des Baxley-Modells]]
-		- [[Universal Model of a User Interface (Bob Baxley)###Tiers und Layers|Tiers und Layers]]
-	- [[Universal Model of a User Interface (Bob Baxley)##Mit dem Modell arbeiten|Mit dem Modell arbeiten]]
-		- [[Universal Model of a User Interface (Bob Baxley)###Priorisierung der Findings|Priorisierung der Findings]]
-	- [[Universal Model of a User Interface (Bob Baxley)##Anwendung des Modells auf andere Felder|Anwendung des Modells auf andere Felder]]
-	- [[Universal Model of a User Interface (Bob Baxley)##Weitere Informationen|Weitere Informationen]]
-
-<!-- End of TOC -->
-
 # Universal Model of a User Interface
-
-
 
 > [!tip] Zusammenfassung
 > Mit «The Universal Model of a User Interface» beschreibt der UX-Experte [Bob Baxley](https://www.linkedin.com/in/bbaxley/) ein Schichtenmodell, mit dessen Hilfe ein interaktives Produkt analysiert werden kann.

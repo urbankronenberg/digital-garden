@@ -5,15 +5,6 @@ tags:
 related: "[[Kompendium Prototyping und Validierung]]"
 keywords: Kompendium, Prototyping, Validierung
 ---
-<!-- Table of Contents arrowType: - | title: Inhaltsverzeichnis  | codeBlocks: y -->
-# Inhaltsverzeichnis
-- [[Komponenten, Patterns, Tokens, Designsysteme#Komponenten, Patterns, Tokens, Designsysteme|Komponenten, Patterns, Tokens, Designsysteme]]
-	- [[Komponenten, Patterns, Tokens, Designsysteme##Der konzeptionelle Ursprung|Der konzeptionelle Ursprung]]
-		- [[Komponenten, Patterns, Tokens, Designsysteme###A Pattern Language – Christopher Alexander|A Pattern Language – Christopher Alexander]]
-		- [[Komponenten, Patterns, Tokens, Designsysteme###Designing Interfaces – Jenifer Tidwell|Designing Interfaces – Jenifer Tidwell]]
-
-<!-- End of TOC -->
-
 # Komponenten, Patterns, Tokens, Designsysteme
 
 ## Der konzeptionelle Ursprung

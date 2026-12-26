@@ -12,30 +12,6 @@ Erläuterungen zu den *Tiers* und *Levels* des Baxley-Modells
 
 Urban Kronenberg (Oktober 2024)
 
-<!-- Table of Contents arrowType: - | title: Inhalt  | codeBlocks: y -->
-# Inhalt
-- [[Universal Model of a User Interface – Erläuterungen#Bob Baxley – Universal Model of a User Interface|Bob Baxley – Universal Model of a User Interface]]
-	- [[Universal Model of a User Interface – Erläuterungen##Tier 3: Presentation|Tier 3: Presentation]]
-		- [[Universal Model of a User Interface – Erläuterungen###Tier 3 in an Nutshell|Tier 3 in an Nutshell]]
-		- [[Universal Model of a User Interface – Erläuterungen###Layer 9 – Text|Layer 9 – Text]]
-		- [[Universal Model of a User Interface – Erläuterungen###Layer 8 – Style|Layer 8 – Style]]
-		- [[Universal Model of a User Interface – Erläuterungen###Layer 7 – Layout|Layer 7 – Layout]]
-	- [[Universal Model of a User Interface – Erläuterungen##Tier 2: Behavior|Tier 2: Behavior]]
-		- [[Universal Model of a User Interface – Erläuterungen###Tier 2 in an Nutshell|Tier 2 in an Nutshell]]
-		- [[Universal Model of a User Interface – Erläuterungen###Layer 6 – User Assistance|Layer 6 – User Assistance]]
-		- [[Universal Model of a User Interface – Erläuterungen###Layer 5 – Editing and Manipulation|Layer 5 – Editing and Manipulation]]
-		- [[Universal Model of a User Interface – Erläuterungen###Layer 4 – Viewing and Navigation|Layer 4 – Viewing and Navigation]]
-	- [[Universal Model of a User Interface – Erläuterungen##Tier 1: Structure|Tier 1: Structure]]
-		- [[Universal Model of a User Interface – Erläuterungen###Tier 1 in an Nutshell|Tier 1 in an Nutshell]]
-		- [[Universal Model of a User Interface – Erläuterungen###Layer 3 – Organizational Model|Layer 3 – Organizational Model]]
-			- [[Universal Model of a User Interface – Erläuterungen####Bemerkungen|Bemerkungen]]
-				- [[Universal Model of a User Interface – Erläuterungen#####Original-Wortlaut Bob Baxley:|Original-Wortlaut Bob Baxley:]]
-		- [[Universal Model of a User Interface – Erläuterungen###Layer 2 – Task Flow|Layer 2 – Task Flow]]
-			- [[Universal Model of a User Interface – Erläuterungen####Scratchpad Task Flow:|Scratchpad Task Flow:]]
-		- [[Universal Model of a User Interface – Erläuterungen###Layer 1 – Conceptual Model|Layer 1 – Conceptual Model]]
-
-<!-- End of TOC -->
-
 ## Tier 3: Presentation
 
 ### Tier 3 in an Nutshell

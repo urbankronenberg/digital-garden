@@ -17,7 +17,7 @@ Winterthur, im Februar 2026
 
 [[Kompendium Prototyping und Validierung|Inhaltsübersicht]]
 [[Vorwort]]
-[[Über mich]]
+[[About me]]
 
 > [!info] Work in Progress
 > Diesem Kompendium werden im Verlauf der kommenden Wochen und Monate kontinuierlich neue Inhalte hinzugefügt.

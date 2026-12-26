@@ -6,14 +6,6 @@ tags:
 related: "[[Kompendium Prototyping und Validierung]]"
 keywords: Kompendium, Prototyping, Validierung
 ---
-<!-- Table of Contents arrowType: - | title: Inhalt  | codeBlocks: y -->
-# Inhalt
-- [[Prototyping – Einführung#Einführung ins Prototyping|Einführung ins Prototyping]]
-	- [[Prototyping – Einführung##Unser Domänenwissen zu Beginn eines Projekts|Unser Domänenwissen zu Beginn eines Projekts]]
-	- [[Prototyping – Einführung##Prototype. Learn. Improve. Repeat. – Iterationen|Prototype. Learn. Improve. Repeat. – Iterationen]]
-
-<!-- End of TOC -->
-
 # Einführung ins Prototyping
 
 > Know thy user, and you are not thy user.
