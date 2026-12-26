@@ -4,6 +4,7 @@ tags:
   - digital-garden
 keywords: Design, Prototyping, Validierung, Kompendium
 related: "[[Kompendium Prototyping und Validierung]]"
+draft: false
 ---
 # Nutzerakzeptanz und Change Management
 

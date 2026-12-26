@@ -5,11 +5,9 @@ tags:
   - digital-garden
 keywords: HF Medienmanagement, Unterricht, Design, Prototyping, Validierung, Kompendium
 related: "[[HF Medienmanagement]]"
+draft: false
 ---
 # Laws of UX
-
-```table-of-contents
-```
 
 ## Einleitung
 

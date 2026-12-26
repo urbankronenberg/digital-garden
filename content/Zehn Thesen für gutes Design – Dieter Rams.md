@@ -4,6 +4,7 @@ tags:
   - digital-garden
 keywords: Design, Dieter Rams,
 related: "[[Kompendium Prototyping und Validierung]]"
+draft: false
 ---
 # Zehn Thesen für gutes Design von Dieter Rams
 

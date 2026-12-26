@@ -4,6 +4,7 @@ tags:
   - digital-garden
 keywords: HF Medienmanagement, Prototyping, Validierung, Validation, Kompendium
 related: "[[HF Medienmanagement]]"
+draft: false
 ---
 # Kompendium Prototyping und Validierung
 

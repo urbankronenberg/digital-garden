@@ -5,6 +5,7 @@ tags:
   - digital-garden
 keywords: UX, Modell,
 related: "[[Universal Model of a User Interface (Bob Baxley)]]"
+draft: false
 ---
 # Bob Baxley – Universal Model of a User Interface
 

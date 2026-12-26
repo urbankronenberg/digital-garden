@@ -5,6 +5,7 @@ tags:
   - digital-garden
 keywords: Kompendium, Prototyping, Validierung
 related: "[[Kompendium Prototyping und Validierung]]"
+draft: false
 ---
 # 10 Usability-Heuristiken von Jakob Nielsen
 

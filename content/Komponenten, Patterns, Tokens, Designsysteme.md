@@ -4,6 +4,7 @@ tags:
   - digital-garden
 related: "[[Kompendium Prototyping und Validierung]]"
 keywords: Kompendium, Prototyping, Validierung
+draft: false
 ---
 # Komponenten, Patterns, Tokens, Designsysteme
 
